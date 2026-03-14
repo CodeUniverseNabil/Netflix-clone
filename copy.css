@@ -1,0 +1,396 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    background-color: black;
+}
+
+.main {
+    background-image: url("assets/image/bg.jpg");
+    background-position: center center;
+    background-size: max(1200px, 100vw);
+    background-repeat: no-repeat;
+    height: 750px;
+    position: relative;
+}
+
+.main .box {
+    width: 100%;
+    height: 100%;
+    opacity: .44;
+    position: absolute;
+    top: 0;
+    background-color: black;
+}
+
+nav {
+    max-width: 60vw;
+    margin: auto;
+    justify-content: space-between;
+    display: flex;
+    align-items: center;
+    height: 100px;
+
+}
+
+nav img {
+    position: relative;
+    z-index: 10;
+}
+
+nav button {
+    position: relative;
+    z-index: 10;
+}
+
+.btn {
+    background-color: red;
+    padding: 7px;
+    border-radius: 5px;
+    border: 1px red;
+}
+
+.hero-buttons input {
+    padding: 10px 101px 10px 10px;
+    color: white;
+    font-size: 18px;
+    border-radius: 4px;
+    background-color: rgba(23, 23, 23, 0.7);
+    border: 2px solid rgba(246, 238, 238, 0.5);
+}
+
+.hero-buttons button {
+    background-color: red;
+    padding: 10px 20px 10px 10px;
+    font-size: 18px;
+    border: 2px solid red;
+    border-radius: 4px;
+    font-weight: bold;
+}
+
+.hero {
+    font-family: Arial, Helvetica, sans-serif;
+    height: 70%;
+    height: calc(100%-100px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    color: white;
+    position: relative;
+    gap: 23px;
+}
+
+.hero> :nth-child(1) {
+    font-family: 'Poppins', sans-serif;
+    font-weight: bolder;
+    font-size: 48px;
+    text-align: center;
+}
+
+.hero> :nth-child(2) {
+    font-weight: 400;
+    font-size: 24px;
+    text-align: center;
+}
+
+.midle {
+    position: relative;
+    top: 20px;
+}
+
+.div {
+    max-width: 95vw;
+    display: flex;
+    margin: auto;
+    top: 0;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.span {
+    color: aliceblue;
+    font-weight: bolder;
+    font-size: 25px;
+}
+
+.image {
+    display: flex;
+    gap: 90px;
+    overflow-x: scroll;
+    border-radius: 5px;
+    position: relative;
+    top: 34px;
+}
+
+.ima img {
+    border-radius: 15%;
+}
+
+.ima img:hover {
+    transform: scale(1.2);
+    transition: cubic-bezier(5s);
+    border-radius: 10px;
+}
+
+.hard {
+    position: relative;
+    top: 80px;
+    height: 100vh;
+}
+
+.modyfoi {
+    max-width: 95vw;
+    margin: auto;
+    display: flex;
+    gap: 32px;
+    flex-direction: column;
+}
+
+.more_box {
+    display: grid;
+    gap: 100px;
+    margin: auto;
+    grid-template-columns: repeat(4, 1fr);
+}
+
+.nex {
+    max-width: 250px;
+    min-height: 140px;
+    padding: 50px 40px 50px 60px;
+    background: linear-gradient(135deg,
+            #192044,
+            #2a284e,
+            #55223e);
+    border-radius: 17px;
+}
+
+.head {
+    color: aliceblue;
+    font-weight: bolder;
+    font-size: 20px;
+}
+
+.nex :nth-child(2) {
+    color: azure;
+    padding-top: 10px;
+    font-size: small;
+}
+
+
+/*MEDIA QUERIES */
+
+/* Large tablets and small desktops (max-width: 1024px) */
+@media (max-width: 1024px) {
+    nav {
+        max-width: 80vw;
+    }
+
+    .hero> :nth-child(1) {
+        font-size: 38px;
+    }
+
+    .hero> :nth-child(2) {
+        font-size: 20px;
+    }
+
+    .more_box {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 40px;
+    }
+
+    .nex {
+        max-width: 100%;
+    }
+
+    .image {
+        gap: 40px;
+    }
+}
+
+/* Tablets (max-width: 768px) */
+@media (max-width: 768px) {
+    .main {
+        height: 600px;
+        background-size: cover;
+    }
+
+    nav {
+        max-width: 90vw;
+        height: 80px;
+    }
+
+    nav img {
+        width: 80px;
+    }
+
+    .hero> :nth-child(1) {
+        font-size: 28px;
+        padding: 0 15px;
+    }
+
+    .hero> :nth-child(2) {
+        font-size: 16px;
+        padding: 0 15px;
+    }
+
+    .hero-buttons {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+        width: 90%;
+    }
+
+    .hero-buttons input {
+        width: 100%;
+        padding: 10px;
+        font-size: 16px;
+        box-sizing: border-box;
+    }
+
+    .hero-buttons button {
+        width: 100%;
+        padding: 12px;
+        font-size: 16px;
+        text-align: center;
+    }
+
+    .more_box {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+
+    .nex {
+        max-width: 100%;
+        padding: 30px 20px;
+    }
+
+    .hard {
+        height: auto;
+        padding-bottom: 60px;
+    }
+
+    .image {
+        gap: 20px;
+    }
+
+    .ima img {
+        width: 120px;
+    }
+}
+
+/* Mobile (max-width: 480px) */
+@media (max-width: 480px) {
+    .main {
+        height: 550px;
+    }
+
+    nav {
+        max-width: 95vw;
+        height: 70px;
+    }
+
+    nav img {
+        width: 70px;
+    }
+
+    .btn {
+        padding: 5px 8px;
+        font-size: 12px;
+    }
+
+    .hero {
+        gap: 15px;
+    }
+
+    .hero> :nth-child(1) {
+        font-size: 22px;
+        padding: 0 10px;
+    }
+
+    .hero> :nth-child(2) {
+        font-size: 14px;
+        padding: 0 10px;
+    }
+
+    .hero-buttons {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+        width: 95%;
+    }
+
+    .hero-buttons input {
+        width: 100%;
+        padding: 10px;
+        font-size: 14px;
+        box-sizing: border-box;
+    }
+
+    .hero-buttons button {
+        width: 100%;
+        padding: 12px;
+        font-size: 15px;
+        text-align: center;
+    }
+
+    .span {
+        font-size: 18px;
+    }
+
+    .more_box {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .nex {
+        max-width: 100%;
+        padding: 25px 20px;
+    }
+
+    .hard {
+        height: auto;
+        top: 40px;
+        padding-bottom: 50px;
+    }
+
+    .midle {
+        top: 10px;
+    }
+
+    .image {
+        gap: 15px;
+    }
+
+    .ima img {
+        width: 100px;
+    }
+
+    .modyfoi {
+        gap: 20px;
+    }
+}
+
+/* Very small mobile (max-width: 360px) */
+@media (max-width: 360px) {
+    .hero> :nth-child(1) {
+        font-size: 18px;
+    }
+
+    .hero> :nth-child(2) {
+        font-size: 13px;
+    }
+
+    nav img {
+        width: 60px;
+    }
+
+    .btn {
+        font-size: 11px;
+        padding: 4px 6px;
+    }
+}
